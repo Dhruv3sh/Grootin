@@ -12,8 +12,6 @@ npm run dev
 
 Open the local URL printed by Vite (usually `http://localhost:5173/new-release`). To check the frontend build, run `npm run build` from `Frontend`.
 
-The `Backend` directory currently contains only an Express dependency scaffold; there is no server implementation or runnable backend yet.
-
 ## Time and next steps
 
 My rough estimate is about 5–7 hours across implementation and UI refinement.
