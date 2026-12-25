@@ -1,0 +1,131 @@
+.catalog-page__layout {
+  width: min(100% - clamp(2rem, 8vw, 5.5rem), 68.75rem);
+  margin: clamp(2rem, 5vw, 3.6rem) auto;
+  padding-inline: clamp(0.5rem, 1.5vw, 1rem);
+}
+
+.catalog-page__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.6rem;
+}
+
+.catalog-page__heading .eyebrow {
+  margin: 0 0 0.5rem;
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.catalog-page__heading h1 {
+  margin: 0 0 0.5rem;
+  color: #101210;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(2.5rem, 5vw, 3.4rem);
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.catalog-page__heading .subheading {
+  margin: 0;
+  color: #7b827a;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+}
+
+.catalog-page__new-release {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding-inline: 1.2rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: #185b43;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.catalog-page__new-release:hover {
+  transform: scale(1.02);
+  transition: all;
+}
+
+.catalog-page__new-release svg {
+  font-size: 1.1rem;
+}
+
+.submit {
+  min-width: clamp(9.75rem, 14vw, 11.75rem);
+  min-height: 3.25rem;
+  padding: 0 1.6rem;
+  border: 2px solid transparent;
+  border-radius: 2rem;
+  background: linear-gradient(#101211, #101211) padding-box,
+    linear-gradient(105deg, #21d8a5, #1a211f 48%, #ff6814) border-box;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0 13px #20d5a27a, 0 0 20px #ff6b126b;
+}
+
+.catalog-page .releases {
+  margin-top: 2.6rem;
+  padding: clamp(1.2rem, 3vw, 1.8rem);
+  border: 1px solid #e7e1d8;
+  border-radius: 1.35rem;
+  background: #fff;
+  box-shadow: 0 0.45rem 1.2rem #40382012;
+}
+
+.catalog-page .releases-heading {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.catalog-page .releases-heading h2 {
+  margin: 0;
+  color: #171917;
+  font-family: Manrope, sans-serif;
+  font-size: 1.1rem;
+}
+
+.catalog-page .count {
+  display: inline-grid;
+  min-width: 1.5rem;
+  min-height: 1.4rem;
+  place-items: center;
+  padding-inline: 0.4rem;
+  border-radius: 0.7rem;
+  background: #f0f3ee;
+  color: #647d65;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 650px) {
+  .catalog-page__layout {
+    width: calc(100% - 1.75rem);
+    margin-top: clamp(1.5rem, 7vw, 2.2rem);
+  }
+
+  .catalog-page__heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .catalog-page__new-release {
+    align-self: flex-start;
+  }
+
+  .catalog-page .releases {
+    margin-top: 1.8rem;
+  }
+}
