@@ -19,9 +19,8 @@
 }
 
 .app-sidebar__brand img {
-  width: min(100%, 11.9rem);
-  max-height: 3.4rem;
-  object-fit: contain;
+  width: min(100%, 10rem);
+  max-height: 5rem;
 }
 
 .app-sidebar__label {
